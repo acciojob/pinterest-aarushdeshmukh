@@ -1,1 +1,26 @@
 /*  your css code here. If applicable */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+img {
+  width: 60%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.text {
+  width: 30%;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #e60023;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
